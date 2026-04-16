@@ -85,19 +85,42 @@ Which phases cover which requirements. Updated during roadmap creation.
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| PAT-01, PAT-02 | Phase 1 | Pending |
-| TEST-01, TEST-02, TEST-03, TEST-04 | Phase 1 | Pending |
-| INFRA-01 | Phase 2 | Pending |
-| STAFF-01–07 | Phase 2 | Pending |
-| APPT-01–07 | Phase 3 | Pending |
-| INFRA-02, INFRA-03, INFRA-04 | Phase 4 | Pending |
-| BILL-01–04 | Phase 5 | Pending |
+| INFRA-01 | Phase 1 | Pending |
+| INFRA-04 | Phase 1 | Pending |
+| PAT-01 | Phase 2 | Pending |
+| PAT-02 | Phase 2 | Pending |
+| TEST-01 | Phase 2 | Pending |
+| TEST-02 | Phase 2 | Pending |
+| STAFF-01 | Phase 3 | Pending |
+| STAFF-02 | Phase 3 | Pending |
+| STAFF-03 | Phase 3 | Pending |
+| STAFF-04 | Phase 3 | Pending |
+| STAFF-05 | Phase 3 | Pending |
+| STAFF-06 | Phase 3 | Pending |
+| STAFF-07 | Phase 3 | Pending |
+| APPT-01 | Phase 4 | Pending |
+| APPT-02 | Phase 4 | Pending |
+| APPT-03 | Phase 4 | Pending |
+| APPT-04 | Phase 4 | Pending |
+| APPT-05 | Phase 4 | Pending |
+| APPT-06 | Phase 4 | Pending |
+| APPT-07 | Phase 4 | Pending |
+| BILL-01 | Phase 5 | Pending |
+| BILL-02 | Phase 5 | Pending |
+| BILL-03 | Phase 5 | Pending |
+| BILL-04 | Phase 5 | Pending |
+| INFRA-02 | Phase 6 | Pending |
+| INFRA-03 | Phase 6 | Pending |
+| TEST-03 | Phase 6 | Pending |
+| TEST-04 | Phase 6 | Pending |
 
 **Coverage:**
-- v1 requirements: 24 total
-- Mapped to phases: 24
+- v1 requirements: 28 total
+- Mapped to phases: 28
 - Unmapped: 0 ✓
+
+**Note:** The prior draft listed 24 requirements; the correct count is 28 (PAT: 2, APPT: 7, STAFF: 7, BILL: 4, INFRA: 4, TEST: 4).
 
 ---
 *Requirements defined: 2026-04-16*
-*Last updated: 2026-04-16 after initial definition*
+*Last updated: 2026-04-16 after roadmap creation*
