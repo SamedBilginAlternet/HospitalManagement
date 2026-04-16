@@ -29,7 +29,11 @@ Decimal phases appear between their surrounding integers in numeric order.
   1. Running `docker compose up` starts PostgreSQL instances (one per service), Redis, and RabbitMQ with no manual steps
   2. All containers pass health checks and are reachable from the host machine
   3. Each discrete feature or step results in one atomic git commit (verified by git log showing clean history)
-**Plans**: TBD
+**Plans**: 3 plans
+Plans:
+- [ ] 01-01-PLAN.md — Repo hygiene and atomic-commit discipline documentation (.gitignore, .gitattributes, README.md, COMMIT_DISCIPLINE.md)
+- [ ] 01-02-PLAN.md — Maven multi-module mono-repo with parent POM, wrapper, and 5 Spring Boot service skeletons
+- [ ] 01-03-PLAN.md — docker-compose.yml for 4 PostgreSQL + Redis + RabbitMQ with health checks, volumes, and hospital-network
 
 ### Phase 2: Patient Service
 **Goal**: A working Patient Service that handles patient profile CRUD and establishes the full testing pyramid pattern for all subsequent services
@@ -97,7 +101,7 @@ Phases execute in numeric order: 1 → 2 → 3 → 4 → 5 → 6
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Infrastructure Foundation | 0/TBD | Not started | - |
+| 1. Infrastructure Foundation | 0/3 | Not started | - |
 | 2. Patient Service | 0/TBD | Not started | - |
 | 3. Doctor/Staff Service | 0/TBD | Not started | - |
 | 4. Appointment Service | 0/TBD | Not started | - |
